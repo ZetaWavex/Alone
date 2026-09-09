@@ -19,7 +19,10 @@ G4 = 'G4.wav'
 G5 = 'G5.wav'
 
 pygame.mixer.init()
-os.system("cls")
+try:
+    os.system("cls")
+except:
+    os.system("clear")
 
 #1
 for x in range(4):
