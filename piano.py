@@ -7,8 +7,8 @@ def clean():
     os.system("cls")
 
 pygame.mixer.init()
-print("Hello Mashmello piano!")
 clean()
+print("Hello Mashmello piano!")
 
 def play_wav(filename):
     pygame.mixer.music.load(filename)
